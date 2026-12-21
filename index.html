@@ -1,55 +1,489 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Beginner-friendly HTML, CSS and JavaScript lessons and projects from VR Digital Guide.">
-<meta name="theme-color" content="#071a36">
-<title>VR Digital Guide | Learn · Build · Grow</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header"><div class="container nav">
-<a class="brand" href="#home"><span class="logo">VR</span><span>VR DIGITAL <b>GUIDE</b><small>LEARN · BUILD · GROW</small></span></a>
-<button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation"><i></i><i></i><i></i></button>
-<nav id="navlinks"><a href="#learn">Learn</a><a href="#projects">Projects</a><a href="#ebook">Ebook</a><a href="#about">About</a><a class="navbtn" href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">GitHub ↗</a></nav>
-</div></header>
-<main id="main">
-<section class="hero" id="home"><div class="container hero-grid">
-<div><p class="eyebrow">YOUR PRACTICAL CODING START</p><h1>Learn to code.<br><em>Build what’s next.</em></h1>
-<p class="lead">A beginner-friendly space to learn web development with clear lessons, hands-on projects and practical resources.</p>
-<div class="actions"><a class="btn primary" href="#projects">Explore projects →</a><a class="btn ghost" href="#learn">Start learning</a></div>
-<div class="hero-note"><span class="pills"><b>H</b><b>C</b><b>JS</b></span><span><strong>HTML · CSS · JavaScript</strong><small>Start with fundamentals, then make something real.</small></span></div></div>
-<div class="visual"><div class="orb"></div><div class="editor"><div class="editor-top"><span>● ● ●</span><span>your-first-site.js</span><b>● LIVE</b></div>
-<div class="code"><p><i>01</i><code><b>const</b> dream = <strong>"developer"</strong>;</code></p><p><i>02</i><code><b>const</b> skills = [</code></p><p><i>03</i><code>&nbsp;&nbsp;<strong>"HTML"</strong>, <strong>"CSS"</strong>, <strong>"JavaScript"</strong></code></p><p><i>04</i><code>];</code></p><p><i>05</i><code><b>function</b> <em>build</em>() {</code></p><p><i>06</i><code>&nbsp;&nbsp;<b>return</b> <strong>"Keep creating."</strong>;</code></p><p><i>07</i><code>}</code></p><p><i>08</i><code><small>// Your journey starts here_</small></code></p></div><div class="editor-bottom">● All systems ready <span>UTF-8 · JavaScript</span></div></div><div class="float f1"><b>05</b> Projects</div><div class="float f2"><b>&lt;/&gt;</b> Build & learn</div></div>
-</div><div class="container hero-foot"><span>DESIGNED FOR BEGINNERS</span><i></i><span>MADE FOR BUILDING</span><i></i><span>GROW AT YOUR PACE</span></div></section>
-<section class="section" id="learn"><div class="container"><div class="heading"><div><p class="eyebrow">THE LEARNING PATH</p><h2>Build your foundation.<br><em>One skill at a time.</em></h2></div><p>You don’t need to know everything to begin. Learn the core tools, practise each concept and grow your confidence by building.</p></div>
-<div class="learn-grid">
-<article class="learn-card"><div class="tech html">&lt;H&gt;</div><small>01 / STRUCTURE</small><h3>HTML</h3><p>Give every webpage a clear structure with headings, links, forms and semantic elements.</p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content" target="_blank" rel="noopener">Explore HTML guide ↗</a></article>
-<article class="learn-card featured"><div class="tech css">✳</div><small>02 / DESIGN</small><h3>CSS</h3><p>Bring pages to life with colours, typography, layouts, responsive design and thoughtful details.</p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics" target="_blank" rel="noopener">Explore CSS guide ↗</a></article>
-<article class="learn-card"><div class="tech js">JS</div><small>03 / INTERACTION</small><h3>JavaScript</h3><p>Add behaviour with variables, functions, events and DOM updates to make pages interactive.</p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener">Explore JavaScript guide ↗</a></article>
-</div></div></section>
-<section class="section projects" id="projects"><div class="container"><div class="heading"><div><p class="eyebrow">LEARN BY DOING</p><h2>Small projects.<br><em>Real progress.</em></h2></div><p>Practise the concepts with five beginner projects. Visit the public repository to access the source-code pack and run each project locally.</p></div>
-<div class="project-grid">
-<article class="project"><img src="https://raw.githubusercontent.com/vivekrj7739/VR-Digital-Guide/main/project-1-profile.png" alt="Personal profile website project preview" loading="lazy"><div><small>PROJECT 01 · HTML / CSS / JS</small><h3>Personal Profile</h3><p>Create a responsive portfolio with an introduction, skills and project links.</p><a href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Explore source ↗</a></div></article>
-<article class="project"><img src="https://raw.githubusercontent.com/vivekrj7739/VR-Digital-Guide/main/project-2-product-cards.png" alt="Digital product card project preview" loading="lazy"><div><small>PROJECT 02 · CSS GRID / JS</small><h3>Digital Product Card</h3><p>Design a product card and reveal more details with a simple interaction.</p><a href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Explore source ↗</a></div></article>
-<article class="project"><img src="https://raw.githubusercontent.com/vivekrj7739/VR-Digital-Guide/main/project-3-counter.png" alt="Counter app project preview" loading="lazy"><div><small>PROJECT 03 · JAVASCRIPT</small><h3>Counter App</h3><p>Understand state and click events with increase, decrease and reset controls.</p><a href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Explore source ↗</a></div></article>
-<article class="project"><img src="https://raw.githubusercontent.com/vivekrj7739/VR-Digital-Guide/main/project-4-todo.png" alt="To-do list project preview" loading="lazy"><div><small>PROJECT 04 · DOM / STORAGE</small><h3>To-do List</h3><p>Add, complete and delete tasks while learning how browser storage works.</p><a href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Explore source ↗</a></div></article>
-<article class="project wide"><img src="https://raw.githubusercontent.com/vivekrj7739/VR-Digital-Guide/main/project-5-quiz-result.png" alt="Web development quiz result screen preview" loading="lazy"><div><small>PROJECT 05 · ARRAYS / LOGIC</small><h3>Interactive Quiz</h3><p>Build a multiple-choice quiz with answer feedback, score tracking and a results screen.</p><a href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Explore source ↗</a></div></article>
-</div><div class="center"><a class="btn outline" href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">View all code on GitHub ↗</a></div></div></section>
-<section class="ebook" id="ebook"><div class="container ebook-grid"><div class="book-art"><div class="book"><small>VR DIGITAL GUIDE</small><div>&lt; / &gt;</div><h3>WEB<br>DEVELOPMENT<br><em>ZERO TO HERO</em></h3><footer>HTML · CSS · JAVASCRIPT</footer></div></div>
-<div><p class="eyebrow">THE BEGINNER'S GUIDE</p><h2>Learn the basics.<br><em>Make your first website.</em></h2><p class="ebook-text">Explore the VR Digital Guide learning resource for a practical introduction to HTML, CSS and JavaScript, supported by beginner projects and exercises.</p><ul><li>Beginner-friendly learning path</li><li>Practical coding examples</li><li>Five projects to practise</li></ul><a class="btn primary" href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Explore the guide repository ↗</a><p class="note">For the current ebook PDF and source files, check the repository or contact the creator.</p></div></div></section>
-<section class="section about" id="about"><div class="container about-grid"><div><p class="eyebrow">ABOUT VR DIGITAL GUIDE</p><h2>Knowledge grows<br><em>when you put it to work.</em></h2></div><div><p>VR Digital Guide is a learning brand focused on making programming and web development easier to approach for beginners. The goal is simple: explain the fundamentals, encourage hands-on practice and help learners create projects they can share.</p><a href="https://github.com/vivekrj7739" target="_blank" rel="noopener">Meet the creator on GitHub ↗</a></div></div><div class="container values"><span><b>01</b> Learn clearly</span><span><b>02</b> Practise often</span><span><b>03</b> Build confidently</span><span><b>04</b> Keep growing</span></div></section>
-<section class="section faq"><div class="container faq-grid"><div><p class="eyebrow">QUICK ANSWERS</p><h2>Got questions?<br><em>Start here.</em></h2><p class="muted">A few helpful details before you begin learning.</p></div><div class="faqs">
-<article><button class="question" aria-expanded="false">Is this suitable for complete beginners?<b>+</b></button><div class="answer" hidden><p>Yes. The learning path starts with HTML structure, then CSS styling and JavaScript basics. Practise each topic as you go.</p></div></article>
-<article><button class="question" aria-expanded="false">Do I need paid software?<b>+</b></button><div class="answer" hidden><p>No paid software is required for the beginner projects. A modern browser and a code editor such as Visual Studio Code are enough.</p></div></article>
-<article><button class="question" aria-expanded="false">Where can I get the project source code?<b>+</b></button><div class="answer" hidden><p>Visit the public GitHub repository and open the source-code ZIP or project folders described in its README.</p></div></article>
-<article><button class="question" aria-expanded="false">Does the product card include real payment checkout?<b>+</b></button><div class="answer" hidden><p>No. It is a front-end learning demo. Real payments require an approved provider and secure server-side payment verification.</p></div></article>
-</div></div></section>
-<section class="closing"><div class="container"><p class="eyebrow">YOUR NEXT STEP STARTS NOW</p><h2>Don’t just watch tutorials.<br><em>Build something.</em></h2><p>Pick a project, open the code and make it your own.</p><a class="btn primary" href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">Start building on GitHub ↗</a></div></section>
-</main>
-<footer class="footer"><div class="container footer-top"><a class="brand" href="#home"><span class="logo">VR</span><span>VR DIGITAL <b>GUIDE</b><small>LEARN · BUILD · GROW</small></span></a><p>Made for curious minds and future builders.</p><div><a href="#learn">Learn</a><a href="#projects">Projects</a><a href="#ebook">Ebook</a><a href="https://github.com/vivekrj7739/VR-Digital-Guide" target="_blank" rel="noopener">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> VR Digital Guide. All rights reserved.</span><a href="#home">Back to top ↑</a></div></footer>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Beginner-friendly HTML, CSS and JavaScript lessons and projects from VR Digital Guide."
+    />
+    <meta name="theme-color" content="#071a36" />
+    <title>VR Digital Guide | Learn · Build · Grow</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="#home"
+          ><span class="logo">VR</span
+          ><span
+            >VR DIGITAL <b>GUIDE</b><small>LEARN · BUILD · GROW</small></span
+          ></a
+        >
+        <button
+          class="menu"
+          id="menu"
+          aria-expanded="false"
+          aria-controls="navlinks"
+          aria-label="Toggle navigation"
+        >
+          <i></i><i></i><i></i>
+        </button>
+        <nav id="navlinks">
+          <a href="#learn">Learn</a><a href="#projects">Projects</a
+          ><a href="#ebook">Ebook</a><a href="#about">About</a
+          ><a
+            class="navbtn"
+            href="https://github.com/vivekrj7739/VR-Digital-Guide"
+            target="_blank"
+            rel="noopener"
+            >GitHub ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">YOUR PRACTICAL CODING START</p>
+            <h1>Learn to code.<br /><em>Build what’s next.</em></h1>
+            <p class="lead">
+              A beginner-friendly space to learn web development with clear
+              lessons, hands-on projects and practical resources.
+            </p>
+            <div class="actions">
+              <a class="btn primary" href="#projects">Explore projects →</a
+              ><a class="btn ghost" href="#learn">Start learning</a>
+            </div>
+            <div class="hero-note">
+              <span class="pills"><b>H</b><b>C</b><b>JS</b></span
+              ><span
+                ><strong>HTML · CSS · JavaScript</strong
+                ><small
+                  >Start with fundamentals, then make something real.</small
+                ></span
+              >
+            </div>
+          </div>
+          <div class="visual">
+            <div class="orb"></div>
+            <div class="editor">
+              <div class="editor-top">
+                <span>● ● ●</span><span>your-first-site.js</span><b>● LIVE</b>
+              </div>
+              <div class="code">
+                <p>
+                  <i>01</i
+                  ><code
+                    ><b>const</b> dream = <strong>"developer"</strong>;</code
+                  >
+                </p>
+                <p>
+                  <i>02</i><code><b>const</b> skills = [</code>
+                </p>
+                <p>
+                  <i>03</i
+                  ><code
+                    >&nbsp;&nbsp;<strong>"HTML"</strong>,
+                    <strong>"CSS"</strong>, <strong>"JavaScript"</strong></code
+                  >
+                </p>
+                <p><i>04</i><code>];</code></p>
+                <p>
+                  <i>05</i><code><b>function</b> <em>build</em>() {</code>
+                </p>
+                <p>
+                  <i>06</i
+                  ><code
+                    >&nbsp;&nbsp;<b>return</b>
+                    <strong>"Keep creating."</strong>;</code
+                  >
+                </p>
+                <p><i>07</i><code>}</code></p>
+                <p>
+                  <i>08</i
+                  ><code><small>// Your journey starts here_</small></code>
+                </p>
+              </div>
+              <div class="editor-bottom">
+                ● All systems ready <span>UTF-8 · JavaScript</span>
+              </div>
+            </div>
+            <div class="float f1"><b>05</b> Projects</div>
+            <div class="float f2"><b>&lt;/&gt;</b> Build & learn</div>
+          </div>
+        </div>
+        <div class="container hero-foot">
+          <span>DESIGNED FOR BEGINNERS</span><i></i
+          ><span>MADE FOR BUILDING</span><i></i><span>GROW AT YOUR PACE</span>
+        </div>
+      </section>
+      <section class="section" id="learn">
+        <div class="container">
+          <div class="heading">
+            <div>
+              <p class="eyebrow">THE LEARNING PATH</p>
+              <h2>Build your foundation.<br /><em>One skill at a time.</em></h2>
+            </div>
+            <p>
+              You don’t need to know everything to begin. Learn the core tools,
+              practise each concept and grow your confidence by building.
+            </p>
+          </div>
+          <div class="learn-grid">
+            <article class="learn-card">
+              <div class="tech html">&lt;H&gt;</div>
+              <small>01 / STRUCTURE</small>
+              <h3>HTML</h3>
+              <p>
+                Give every webpage a clear structure with headings, links, forms
+                and semantic elements.
+              </p>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+                target="_blank"
+                rel="noopener"
+                >Explore HTML guide ↗</a
+              >
+            </article>
+            <article class="learn-card featured">
+              <div class="tech css">✳</div>
+              <small>02 / DESIGN</small>
+              <h3>CSS</h3>
+              <p>
+                Bring pages to life with colours, typography, layouts,
+                responsive design and thoughtful details.
+              </p>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"
+                target="_blank"
+                rel="noopener"
+                >Explore CSS guide ↗</a
+              >
+            </article>
+            <article class="learn-card">
+              <div class="tech js">JS</div>
+              <small>03 / INTERACTION</small>
+              <h3>JavaScript</h3>
+              <p>
+                Add behaviour with variables, functions, events and DOM updates
+                to make pages interactive.
+              </p>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting"
+                target="_blank"
+                rel="noopener"
+                >Explore JavaScript guide ↗</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section projects" id="projects">
+        <div class="container">
+          <div class="heading">
+            <div>
+              <p class="eyebrow">LEARN BY DOING</p>
+              <h2>Small projects.<br /><em>Real progress.</em></h2>
+            </div>
+            <p>
+              Practise the concepts with five beginner projects. Visit the
+              public repository to access the source-code pack and run each
+              project locally.
+            </p>
+          </div>
+          <div class="project-grid">
+            <article class="project">
+              <img
+                src="https://raw.githubusercontent.com/vrdigitalguides/VR-Digital-Guide/main/project-1-profile.png"
+                alt="Personal profile website project preview"
+                loading="lazy"
+              />
+              <div>
+                <small>PROJECT 01 · HTML / CSS / JS</small>
+                <h3>Personal Profile</h3>
+                <p>
+                  Create a responsive portfolio with an introduction, skills and
+                  project links.
+                </p>
+                <a
+                  href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+                  target="_blank"
+                  rel="noopener"
+                  >Explore source ↗</a
+                >
+              </div>
+            </article>
+            <article class="project">
+              <img
+                src="https://raw.githubusercontent.com/vrdigitalguides/VR-Digital-Guide/main/project-2-product-cards.png"
+                alt="Digital product card project preview"
+                loading="lazy"
+              />
+              <div>
+                <small>PROJECT 02 · CSS GRID / JS</small>
+                <h3>Digital Product Card</h3>
+                <p>
+                  Design a product card and reveal more details with a simple
+                  interaction.
+                </p>
+                <a
+                  href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+                  target="_blank"
+                  rel="noopener"
+                  >Explore source ↗</a
+                >
+              </div>
+            </article>
+            <article class="project">
+              <img
+                src="https://raw.githubusercontent.com/vrdigitalguides/VR-Digital-Guide/main/project-3-counter.png"
+                alt="Counter app project preview"
+                loading="lazy"
+              />
+              <div>
+                <small>PROJECT 03 · JAVASCRIPT</small>
+                <h3>Counter App</h3>
+                <p>
+                  Understand state and click events with increase, decrease and
+                  reset controls.
+                </p>
+                <a
+                  href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+                  target="_blank"
+                  rel="noopener"
+                  >Explore source ↗</a
+                >
+              </div>
+            </article>
+            <article class="project">
+              <img
+                src="https://raw.githubusercontent.com/vrdigitalguides/VR-Digital-Guide/main/project-4-todo.png"
+                alt="To-do list project preview"
+                loading="lazy"
+              />
+              <div>
+                <small>PROJECT 04 · DOM / STORAGE</small>
+                <h3>To-do List</h3>
+                <p>
+                  Add, complete and delete tasks while learning how browser
+                  storage works.
+                </p>
+                <a
+                  href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+                  target="_blank"
+                  rel="noopener"
+                  >Explore source ↗</a
+                >
+              </div>
+            </article>
+            <article class="project wide">
+              <img
+                src="https://raw.githubusercontent.com/vrdigitalguides/VR-Digital-Guide/main/project-5-quiz-result.png"
+                alt="Web development quiz result screen preview"
+                loading="lazy"
+              />
+              <div>
+                <small>PROJECT 05 · ARRAYS / LOGIC</small>
+                <h3>Interactive Quiz</h3>
+                <p>
+                  Build a multiple-choice quiz with answer feedback, score
+                  tracking and a results screen.
+                </p>
+                <a
+                  href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+                  target="_blank"
+                  rel="noopener"
+                  >Explore source ↗</a
+                >
+              </div>
+            </article>
+          </div>
+          <div class="center">
+            <a
+              class="btn outline"
+              href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+              target="_blank"
+              rel="noopener"
+              >View all code on GitHub ↗</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="ebook" id="ebook">
+        <div class="container ebook-grid">
+          <div class="book-art">
+            <div class="book">
+              <small>VR DIGITAL GUIDE</small>
+              <div>&lt; / &gt;</div>
+              <h3>WEB<br />DEVELOPMENT<br /><em>ZERO TO HERO</em></h3>
+              <footer>HTML · CSS · JAVASCRIPT</footer>
+            </div>
+          </div>
+          <div>
+            <p class="eyebrow">THE BEGINNER'S GUIDE</p>
+            <h2>Learn the basics.<br /><em>Make your first website.</em></h2>
+            <p class="ebook-text">
+              Explore the VR Digital Guide learning resource for a practical
+              introduction to HTML, CSS and JavaScript, supported by beginner
+              projects and exercises.
+            </p>
+            <ul>
+              <li>Beginner-friendly learning path</li>
+              <li>Practical coding examples</li>
+              <li>Five projects to practise</li>
+            </ul>
+            <a
+              class="btn primary"
+              href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+              target="_blank"
+              rel="noopener"
+              >Explore the guide repository ↗</a
+            >
+            <p class="note">
+              For the current ebook PDF and source files, check the repository
+              or contact the creator.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section about" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">ABOUT VR DIGITAL GUIDE</p>
+            <h2>Knowledge grows<br /><em>when you put it to work.</em></h2>
+          </div>
+          <div>
+            <p>
+              VR Digital Guide is a learning brand focused on making programming
+              and web development easier to approach for beginners. The goal is
+              simple: explain the fundamentals, encourage hands-on practice and
+              help learners create projects they can share.
+            </p>
+            <a
+              href="https://github.com/vrdigitalguides"
+              target="_blank"
+              rel="noopener"
+              >Meet the creator on GitHub ↗</a
+            >
+          </div>
+        </div>
+        <div class="container values">
+          <span><b>01</b> Learn clearly</span
+          ><span><b>02</b> Practise often</span
+          ><span><b>03</b> Build confidently</span
+          ><span><b>04</b> Keep growing</span>
+        </div>
+      </section>
+      <section class="section faq">
+        <div class="container faq-grid">
+          <div>
+            <p class="eyebrow">QUICK ANSWERS</p>
+            <h2>Got questions?<br /><em>Start here.</em></h2>
+            <p class="muted">
+              A few helpful details before you begin learning.
+            </p>
+          </div>
+          <div class="faqs">
+            <article>
+              <button class="question" aria-expanded="false">
+                Is this suitable for complete beginners?<b>+</b>
+              </button>
+              <div class="answer" hidden>
+                <p>
+                  Yes. The learning path starts with HTML structure, then CSS
+                  styling and JavaScript basics. Practise each topic as you go.
+                </p>
+              </div>
+            </article>
+            <article>
+              <button class="question" aria-expanded="false">
+                Do I need paid software?<b>+</b>
+              </button>
+              <div class="answer" hidden>
+                <p>
+                  No paid software is required for the beginner projects. A
+                  modern browser and a code editor such as Visual Studio Code
+                  are enough.
+                </p>
+              </div>
+            </article>
+            <article>
+              <button class="question" aria-expanded="false">
+                Where can I get the project source code?<b>+</b>
+              </button>
+              <div class="answer" hidden>
+                <p>
+                  Visit the public GitHub repository and open the source-code
+                  ZIP or project folders described in its README.
+                </p>
+              </div>
+            </article>
+            <article>
+              <button class="question" aria-expanded="false">
+                Does the product card include real payment checkout?<b>+</b>
+              </button>
+              <div class="answer" hidden>
+                <p>
+                  No. It is a front-end learning demo. Real payments require an
+                  approved provider and secure server-side payment verification.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="closing">
+        <div class="container">
+          <p class="eyebrow">YOUR NEXT STEP STARTS NOW</p>
+          <h2>Don’t just watch tutorials.<br /><em>Build something.</em></h2>
+          <p>Pick a project, open the code and make it your own.</p>
+          <a
+            class="btn primary"
+            href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+            target="_blank"
+            rel="noopener"
+            >Start building on GitHub ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-top">
+        <a class="brand" href="#home"
+          ><span class="logo">VR</span
+          ><span
+            >VR DIGITAL <b>GUIDE</b><small>LEARN · BUILD · GROW</small></span
+          ></a
+        >
+        <p>Made for curious minds and future builders.</p>
+        <div>
+          <a href="#learn">Learn</a><a href="#projects">Projects</a
+          ><a href="#ebook">Ebook</a
+          ><a
+            href="https://github.com/vrdigitalguides/VR-Digital-Guide"
+            target="_blank"
+            rel="noopener"
+            >GitHub ↗</a
+          >
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span
+          >© <span id="year"></span> VR Digital Guide. All rights
+          reserved.</span
+        ><a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
