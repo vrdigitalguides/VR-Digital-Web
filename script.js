@@ -10,6 +10,12 @@ if (menu && nav) {
     nav.classList.remove('open');
     menu.setAttribute('aria-expanded', 'false');
   }));
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target) && !menu.contains(event.target)) {
+      nav.classList.remove('open');
+      menu.setAttribute('aria-expanded', 'false');
+    }
+  });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') {
       nav.classList.remove('open');

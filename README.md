@@ -55,6 +55,9 @@ The project is designed for:
 ```text
 VR-Digital-Guide/
 ├── index.html       # Main website content
+├── html.html        # In-house HTML beginner lesson
+├── css.html         # In-house CSS beginner lesson
+├── javascript.html  # In-house JavaScript beginner lesson
 ├── style.css        # Site styles and responsive layout
 ├── script.js        # Navigation and FAQ interactions
 ├── favicon.svg      # Website favicon
@@ -91,7 +94,7 @@ Open `http://localhost:5500` in your browser.
 The website should be available at:
 
 ```text
-https://vrdigitalguides.github.io/VR-Digital-Guide/
+https://vivekr7739.github.io/VR-Digital-Guide/
 ```
 
 Deployment can take a few minutes.
@@ -101,6 +104,7 @@ Deployment can take a few minutes.
 Update the site by editing:
 
 - `index.html` for content and links
+- `html.html`, `css.html` and `javascript.html` for the built-in learning guides
 - `style.css` for colors, typography and layout
 - `script.js` for navigation and interactive behavior
 - `favicon.svg` for the browser icon
@@ -128,7 +132,7 @@ This project demonstrates:
 
 ## Author
 
-Created and maintained by [vrdigitalguides](https://github.com/vrdigitalguides).
+Created and maintained by [vivekr7739](https://github.com/vivekr7739).
 
 ## License
 

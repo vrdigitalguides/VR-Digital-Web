@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Learn CSS basics with a beginner-friendly guide from VR Digital Guide." />
+    <meta name="theme-color" content="#071a36" />
+    <title>CSS Basics | VR Digital Guide</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="index.html"><span class="logo">VR</span><span>VR DIGITAL <b>GUIDE</b><small>LEARN · BUILD · GROW</small></span></a>
+        <button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation"><i></i><i></i><i></i></button>
+        <nav id="navlinks">
+          <a href="index.html">Home</a><a href="index.html#learn">Learning path</a><a href="index.html#projects">Projects</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="lesson-hero">
+        <div class="container">
+          <p class="eyebrow">02 / DESIGN</p>
+          <h1>CSS: bring your page <em>to life.</em></h1>
+          <p>CSS controls how HTML looks: colours, spacing, typography and layouts. Begin with a selector, a property and a value.</p>
+        </div>
+      </section>
+      <section class="lesson-content">
+        <div class="container lesson-layout">
+          <article class="lesson-main">
+            <h2 id="rules">Your first style rule</h2>
+            <p>A CSS rule selects an element and applies one or more declarations. You can put these rules in a separate <code>style.css</code> file.</p>
+            <pre class="lesson-code"><code>/* Make headings stand out */
+h1 {
+  color: #075b75;
+  font-size: 2.5rem;
+}
+
+p {
+  line-height: 1.7;
+}</code></pre>
+            <p>Connect that stylesheet inside the document’s <code>&lt;head&gt;</code>:</p>
+            <pre class="lesson-code"><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+            <div class="lesson-tip"><strong>Try it:</strong> Change the heading colour and font size, save the file, then refresh your browser.</div>
+            <h2 id="layout">Create a simple layout</h2>
+            <p>CSS Grid is useful for arranging cards in columns. A flexible minimum width lets the layout adapt to smaller screens.</p>
+            <pre class="lesson-code"><code>.cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(220px, 1fr)
+  );
+  gap: 1rem;
+}</code></pre>
+            <h2 id="practice">Style a profile page</h2>
+            <p>Give your page a background colour, set a readable line height and use a card layout for your interests. Check the result on a narrow screen too.</p>
+            <div class="lesson-next"><a href="html.html">← Previous: HTML</a><a href="javascript.html">Next: JavaScript →</a></div>
+          </article>
+          <aside class="lesson-aside" aria-label="Learning path">
+            <h2>Learning path</h2>
+            <a href="html.html">01 · HTML structure</a>
+            <a href="css.html">02 · CSS styling</a>
+            <a href="javascript.html">03 · JavaScript interaction</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="container footer-bottom"><span>© <span id="year"></span> VR Digital Guide</span><a href="index.html">Back to home ↑</a></div></footer>
+  </body>
+</html>
